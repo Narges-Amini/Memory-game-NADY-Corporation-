@@ -9,7 +9,7 @@
     "scripts": {
     "start": "node server.js",
   },
-  "repository": {
+    "repository": {
     "type": "git",
     "url": "git+https://github.com/Narges-Amini/Memory-game-NADY-Corporation-.git"
   },
