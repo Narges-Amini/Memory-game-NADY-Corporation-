@@ -5,10 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Memory Game</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body>
+  <body class="main-page">
     <header></header>
-    <main></main>
+    <main>
+      <h1>Memory match</h1>
+      <p>You have 15 attempts to match all of them</p>
+      <div class="attempts-scale">
+        <div class="attempts-scale-text">
+          <p>Attempts</p>
+          <p>0/15</p>
+        </div>
+        <div class="attempts-scale-line">
+          <div class="attempts-scale-inside-line"></div>
+        </div>
+      </div>
+      <div class="card-grid">
+        <div class="card" onclick="this.classList.toggle('flipped')">
+          <div class="card-back">
+            <img src="animalMemoryGameAssets/donkey.png" alt="Card Front" />
+          </div>
+          <div class="card-front">
+            <img src="logo/NADY-logo.svg" alt="Card Back" class="NADY-logo" />
+          </div>
+        </div>
+      </div>
+      <button type="button" class="restart-button">Restart</button>
+    </main>
     <footer></footer>
   </body>
 </html>
