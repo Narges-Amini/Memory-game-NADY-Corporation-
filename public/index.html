@@ -16,28 +16,25 @@
     <header></header>
     <main>
       <h1>Memory match</h1>
-      <p>You have 15 attempts to match all of them</p>
+      <p>You have 20 attempts to match all of them</p>
       <div class="attempts-scale">
         <div class="attempts-scale-text">
           <p>Attempts</p>
-          <p>0/15</p>
+          <p id="count-of-attempts">0/20</p>
         </div>
         <div class="attempts-scale-line">
-          <div class="attempts-scale-inside-line"></div>
+          <div
+            class="attempts-scale-inside-line"
+            id="attempts-scale-inside-line"
+          ></div>
         </div>
       </div>
-      <div class="card-grid">
-        <div class="card" onclick="this.classList.toggle('flipped')">
-          <div class="card-back">
-            <img src="animalMemoryGameAssets/donkey.png" alt="Card Front" />
-          </div>
-          <div class="card-front">
-            <img src="logo/NADY-logo.svg" alt="Card Back" class="NADY-logo" />
-          </div>
-        </div>
-      </div>
-      <button type="button" class="restart-button">Restart</button>
+      <div class="card-grid" id="card-grid"></div>
+      <button type="button" class="restart-button" id="restart-button">
+        Restart
+      </button>
     </main>
     <footer></footer>
+    <script src="script.js"></script>
   </body>
 </html>
